@@ -11,11 +11,6 @@
               <h1 class="page-title">阿尔茨海默病相关微生物数据库</h1>
               <p class="page-subtitle">探索肠道微生物与阿尔茨海默病的关联机制</p>
             </div>
-            <div class="header-actions">
-              <el-button @click="exportData" icon="el-icon-download">
-                导出数据
-              </el-button>
-            </div>
           </div>
         </div>
       </section>
